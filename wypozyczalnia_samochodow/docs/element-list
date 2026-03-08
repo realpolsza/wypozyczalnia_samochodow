@@ -1,0 +1,7 @@
+module:org.example.wypozyczalnia_samochodow
+model
+network
+org.example.wypozyczalnia_samochodow
+org.example.wypozyczalnia_samochodow.controller
+org.example.wypozyczalnia_samochodow.view
+request

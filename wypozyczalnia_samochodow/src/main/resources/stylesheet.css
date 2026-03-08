@@ -1,0 +1,187 @@
+/* --- GŁÓWNE USTAWIENIA --- */
+.root {
+    -fx-font-family: "Segoe UI", sans-serif;
+    -fx-background-color: #1d1f21;
+    -fx-text-fill: #e5e5e5;
+}
+
+/* --- PASEK NAWIGACJI --- */
+.topBar {
+    -fx-background-color: linear-gradient(to bottom, #2d2f31, #232527);
+    -fx-alignment: CENTER;
+    -fx-border-color: #3d3f41;
+}
+
+.topBar .button {
+    -fx-text-fill: #f3f3f3;
+    -fx-font-size: 15px;
+}
+
+.Logo {
+    -fx-border-color: transparent;
+    -fx-background-color: transparent;
+    -fx-border-width: 0px;
+}
+.Logo:hover {
+    -fx-background-color: transparent;
+}
+
+/* --- PRZYCISKI (Ogólne) --- */
+.button {
+    -fx-background-color: #2980b9;
+    -fx-text-fill: white;
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+    -fx-cursor: hand;
+}
+
+.button:hover {
+    -fx-background-color: #3498db;
+    -fx-background-radius: 20;
+    -fx-border-radius: 20;
+    -fx-text-fill: #000;
+}
+
+.button:pressed {
+    -fx-background-color: #1f6d96;
+}
+
+/* --- SPECJALNE PRZYCISKI --- */
+/* Czerwony przycisk (Usuwanie) */
+.button-delete {
+    -fx-background-color: #ff4444;
+    -fx-text-fill: white;
+}
+.button-delete:hover {
+    -fx-background-color: #cc0000;
+}
+
+/* Zielony przycisk (Dodawanie/Zapis) */
+.button-success {
+    -fx-base: #4CAF50; /* Base automatycznie wylicza gradienty */
+    -fx-text-fill: white;
+}
+
+/* Niebieski przycisk akcji (Szczegóły, Przejdź dalej) */
+.button-action {
+    -fx-base: #2196F3;
+    -fx-text-fill: white;
+}
+
+/* --- NAGŁÓWKI I TEKSTY --- */
+Text {
+    -fx-fill: #ffffff;
+    -fx-font-family: "Verdana";
+}
+
+.label {
+    -fx-text-fill: #ffffff;
+}
+
+/* Główny nagłówek (np. WelcomePage, ContactView) */
+.welcome-header {
+    -fx-font-weight: bold;
+    -fx-font-size: 24px;
+}
+
+/* Mniejszy nagłówek (np. UserEdit, Reservation) */
+.subheader {
+    -fx-font-weight: bold;
+    -fx-font-size: 16px; /* Zmieniono z 18px dla spójności */
+}
+
+/* Jeszcze większy nagłówek z klasy header w kodzie */
+.header-large {
+    -fx-font-size: 24pt;
+    -fx-font-weight: bold;
+}
+
+/* Tytuły w panelu administratora */
+.admin-title {
+    -fx-font-size: 20px;
+    -fx-font-weight: bold;
+}
+
+/* Informacje pomocnicze (szary tekst) */
+.info-label {
+    -fx-text-fill: gray;
+    -fx-font-style: italic;
+}
+
+/* Teksty błędów */
+.error-text {
+    -fx-fill: #ff4444; /* Dla obiektu Text */
+    -fx-text-fill: #ff4444; /* Dla obiektu Label */
+    -fx-font-weight: bold;
+}
+
+/* Tekst informacyjny (np. brak wyników) */
+.info-text {
+    -fx-font-size: 14px;
+}
+
+/* Pytania w FAQ */
+.question-text {
+    -fx-font-weight: bold;
+    -fx-font-size: 14px;
+}
+
+/* --- FORMULARZE --- */
+.text-field, .password-field {
+    -fx-background-color: #2b2d2f;
+    -fx-text-fill: #ffffff;
+    -fx-prompt-text-fill: #aaaaaa;
+    -fx-background-radius: 5;
+    -fx-border-color: #3e4042;
+    -fx-border-radius: 5;
+}
+
+.text-field:focused, .password-field:focused {
+    -fx-border-color: #2980b9;
+}
+
+/* --- TABELE --- */
+.table-view {
+    -fx-background-color: #2b2d2f;
+}
+
+/* --- KAFELKI SAMOCHODÓW (CarTileView) --- */
+.car-tile {
+    -fx-padding: 10;
+    -fx-background-color: #333333;
+    -fx-background-radius: 10;
+    -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.5), 10, 0, 0, 0);
+}
+
+.image-container {
+    -fx-background-color: #222222;
+    -fx-background-radius: 5;
+}
+
+.tile-brand {
+    -fx-font-weight: bold;
+    -fx-font-size: 16px;
+    -fx-fill: white;
+}
+
+.tile-model {
+    -fx-font-size: 14px;
+    -fx-fill: white;
+}
+
+.tile-details {
+    -fx-fill: #cccccc;
+    -fx-font-size: 11px;
+}
+
+/* --- KONTENERY I SCROLLPANE --- */
+.padded-container {
+    -fx-padding: 20;
+}
+
+.transparent-scroll {
+    -fx-background-color: transparent;
+}
+.transparent-scroll > .viewport {
+    -fx-background-color: transparent;
+}
